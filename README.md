@@ -20,48 +20,6 @@ App nativo para iOS que armazena o histórico da área de transferência (clipbo
 - Xcode 14.0 ou superior
 - Swift 5.7 ou superior
 
-## Como Abrir o Projeto no Xcode
-
-Como este projeto foi criado sem o arquivo `.xcodeproj` completo, você precisará criar um novo projeto Xcode e importar os arquivos:
-
-### Passo 1: Criar Novo Projeto no Xcode
-
-1. Abra o Xcode
-2. Selecione **File > New > Project**
-3. Escolha **iOS > App**
-4. Configure o projeto:
-   - **Product Name**: HST-Clipboard
-   - **Team**: Selecione seu time de desenvolvimento
-   - **Organization Identifier**: com.seudominio (use seu próprio)
-   - **Interface**: SwiftUI
-   - **Language**: Swift
-   - **Storage**: None
-5. Salve o projeto em uma pasta temporária
-
-### Passo 2: Substituir os Arquivos
-
-1. Delete todos os arquivos Swift que o Xcode criou (exceto o arquivo do app principal)
-2. Copie todos os arquivos da pasta `HST-Clipboard/` deste repositório para o projeto Xcode
-3. No Xcode, clique com botão direito na pasta do projeto > **Add Files to "HST-Clipboard"**
-4. Selecione todos os arquivos Swift e adicione ao projeto
-5. Substitua o `Info.plist` pelo fornecido neste repositório
-
-### Passo 3: Configurar o Projeto
-
-1. Selecione o projeto no navegador (ícone azul no topo)
-2. Na aba **Signing & Capabilities**:
-   - Selecione seu **Team**
-   - O Xcode criará automaticamente o **Bundle Identifier**
-3. Em **Deployment Info**:
-   - **Deployment Target**: iOS 15.0
-   - **Supported Destinations**: iPhone, iPad
-
-### Passo 4: Executar no Simulador ou Dispositivo
-
-1. Selecione um simulador iOS ou seu dispositivo físico
-2. Pressione **Cmd + R** ou clique no botão Play
-3. O app será compilado e executado
-
 ## Como Usar o App
 
 ### Primeira Execução
@@ -127,24 +85,6 @@ O iOS não permite que apps monitorem o clipboard em background por questões de
 2. **Widget**: Criar um widget que mostre itens recentes
 3. **App Clips**: Pequenos clipes do app que podem ser acessados rapidamente
 
-## Publicar na App Store
-
-### Preparação
-
-1. Configure um **App Icon** nas Assets
-2. Configure **Screenshots** do app funcionando
-3. Crie uma conta no **Apple Developer Program** (99 USD/ano)
-4. Configure **App Store Connect**
-
-### Steps para Publicação
-
-1. No Xcode, selecione **Product > Archive**
-2. Após o archive, clique em **Distribute App**
-3. Selecione **App Store Connect**
-4. Siga o assistente de upload
-5. No App Store Connect, preencha todas as informações necessárias
-6. Submeta para revisão
-
 ## Contribuindo
 
 Este é um projeto pessoal, mas sugestões são bem-vindas! Abra uma issue ou pull request.
@@ -160,6 +100,7 @@ Para dúvidas ou sugestões sobre o projeto, abra uma issue no repositório.
 ## Changelog
 
 ### v1.0.0 - Versão Inicial
+
 - Histórico de textos e imagens
 - Limite de 50 MB
 - Ordenação por último uso
